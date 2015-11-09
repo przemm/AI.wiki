@@ -18,9 +18,9 @@ Strona zbudowana została z wykorzystaniem WordPress'a.
 - Wyświetlanie najnowszych planów polowań
 - Prezentacja informacji o zarządzie i członkach koła
 
-[Diagram przypadków użycia](http://zapodaj.net/4370f2a9dee7c.png.html)
+[Diagram przypadków użycia](http://zapodaj.net/images/4370f2a9dee7c.png)
 
-[Diagram przypadków użycia po wprowadzeniu zmian](http://zapodaj.net/20828644093d4.png.html) (Dodano zarządzanie SEO oraz google analitics.)
+[Diagram przypadków użycia po wprowadzeniu zmian](http://zapodaj.net/images/20828644093d4.png) (Dodano zarządzanie SEO oraz google analitics.)
 
 #### Plany na przyszłość:
 * Bieżąca aktualzacji strony
